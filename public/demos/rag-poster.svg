@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#020617"/>
+  <rect x="180" y="180" width="220" height="280" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+  <rect x="440" y="220" width="220" height="240" rx="16" fill="#0f172a" stroke="#a78bfa" stroke-opacity="0.5"/>
+  <rect x="700" y="160" width="380" height="360" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="80" y="90" fill="#67e8f9" font-family="ui-sans-serif,system-ui" font-size="36">RAG Assistant Demo</text>
+  <text x="80" y="140" fill="#94a3b8" font-family="ui-sans-serif,system-ui" font-size="22">Documents ’ Retrieval ’ Cited Answer</text>
+</svg>
